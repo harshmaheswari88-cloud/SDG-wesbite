@@ -1,0 +1,509 @@
+/* ==========================================================================
+   CHRIST (Deemed to be University) — Portal Base & Header/Footer Stylesheet
+   Standardized layout matching christuniversity.in & lavasa.christuniversity.in
+   ========================================================================== */
+
+:root {
+  --cu-navy: #002147;
+  --cu-navy-dark: #00152e;
+  --cu-navy-light: #0d386d;
+  --cu-gold: #cfa846;
+  --cu-gold-hover: #b89234;
+  --cu-gold-light: #fef8e7;
+  --cu-green: #2e7d32;
+  --cu-green-dark: #1b5e20;
+  --cu-green-light: #e8f5e9;
+  --cu-text-main: #2b2b2b;
+  --cu-text-muted: #5f6368;
+  --cu-border: #e0e4e9;
+  --cu-bg-light: #f7f9fa;
+  --cu-white: #ffffff;
+  --cu-shadow: 0 4px 12px rgba(0, 33, 71, 0.08);
+  --cu-radius: 6px;
+  --font-serif: 'Trajan Pro', 'Cinzel', 'Times New Roman', Georgia, serif;
+  --font-sans: 'Open Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--cu-text-main);
+  background-color: #f4f6f8;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--cu-navy);
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+a:hover {
+  color: var(--cu-gold);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Container */
+.cu-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ==========================================================================
+   1. University Top Notification & Utility Bar
+   ========================================================================== */
+.cu-topbar {
+  background-color: var(--cu-navy-dark);
+  color: #d1d5db;
+  font-size: 0.78rem;
+  border-bottom: 1px solid rgba(207, 168, 70, 0.3);
+}
+
+.cu-topbar-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.cu-topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.cu-badge-naac {
+  background: var(--cu-gold);
+  color: var(--cu-navy-dark);
+  font-weight: 800;
+  font-size: 0.72rem;
+  padding: 2px 8px;
+  border-radius: 3px;
+  letter-spacing: 0.5px;
+}
+
+.cu-topbar-link {
+  color: #d1d5db;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.cu-topbar-link:hover {
+  color: var(--cu-gold);
+}
+
+.cu-topbar-divider {
+  color: rgba(255, 255, 255, 0.2);
+}
+
+.cu-topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.cu-campus-select-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.cu-campus-select {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(207, 168, 70, 0.4);
+  color: #ffffff;
+  padding: 3px 8px;
+  border-radius: 3px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  outline: none;
+  cursor: pointer;
+}
+
+.cu-campus-select option {
+  background: var(--cu-navy);
+  color: #ffffff;
+}
+
+/* ==========================================================================
+   2. Main University Brand Header
+   ========================================================================== */
+.cu-main-header {
+  background: var(--cu-white);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  padding: 12px 0;
+}
+
+.cu-header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cu-brand-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.cu-brand-logo {
+  height: 68px;
+  width: auto;
+}
+
+.cu-header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.cu-header-tagline {
+  text-align: right;
+  border-right: 2px solid var(--cu-gold);
+  padding-right: 18px;
+}
+
+.cu-tagline-main {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--cu-navy);
+  letter-spacing: 0.5px;
+}
+
+.cu-tagline-sub {
+  font-size: 0.78rem;
+  color: var(--cu-green);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.cu-search-box {
+  display: flex;
+  align-items: center;
+  background: #f1f4f8;
+  border: 1px solid #d0d7de;
+  border-radius: 20px;
+  padding: 4px 12px;
+}
+
+.cu-search-box input {
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 0.82rem;
+  padding: 4px;
+  width: 140px;
+  transition: width 0.3s ease;
+}
+
+.cu-search-box input:focus {
+  width: 180px;
+}
+
+.cu-search-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--cu-navy);
+  font-size: 0.85rem;
+}
+
+/* ==========================================================================
+   3. Global University Mega Navigation
+   ========================================================================== */
+.cu-nav-bar {
+  background: var(--cu-navy);
+  border-bottom: 3px solid var(--cu-gold);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.cu-nav-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cu-nav-menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.cu-nav-item {
+  position: relative;
+}
+
+.cu-nav-link {
+  display: block;
+  padding: 13px 18px;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.88rem;
+  text-decoration: none;
+  letter-spacing: 0.2px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.cu-nav-link:hover,
+.cu-nav-item.active .cu-nav-link {
+  background: rgba(207, 168, 70, 0.2);
+  color: var(--cu-gold);
+}
+
+.cu-nav-item.active .cu-nav-link {
+  border-bottom: 3px solid var(--cu-gold);
+  margin-bottom: -3px;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.cu-mobile-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 1.4rem;
+  cursor: pointer;
+  padding: 10px;
+}
+
+/* ==========================================================================
+   4. Breadcrumb Bar
+   ========================================================================== */
+.cu-breadcrumb-bar {
+  background: #eef2f6;
+  border-bottom: 1px solid #dce2e8;
+  padding: 8px 0;
+  font-size: 0.82rem;
+}
+
+.cu-breadcrumb-list {
+  display: flex;
+  list-style: none;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.cu-breadcrumb-list li+li:before {
+  content: "›";
+  color: #8c9ba5;
+  margin-right: 8px;
+  font-weight: bold;
+}
+
+.cu-breadcrumb-list a {
+  color: var(--cu-navy);
+  text-decoration: none;
+}
+
+.cu-breadcrumb-list a:hover {
+  color: var(--cu-gold-hover);
+  text-decoration: underline;
+}
+
+.cu-breadcrumb-current {
+  color: #555555;
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   5. Center Hero Banner (1920 x 450 px standard)
+   ========================================================================== */
+.cu-hero-banner {
+  position: relative;
+  background: #002147;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+.cu-hero-image {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  display: block;
+}
+
+/* ==========================================================================
+   6. University Global Footer
+   ========================================================================== */
+.cu-footer {
+  background: #001833;
+  color: #b0bec5;
+  margin-top: 60px;
+  border-top: 4px solid var(--cu-gold);
+  font-size: 0.88rem;
+}
+
+.cu-footer-top {
+  padding: 50px 0 35px 0;
+}
+
+.cu-footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.3fr;
+  gap: 36px;
+}
+
+.cu-footer-col h4 {
+  color: var(--cu-gold);
+  font-family: var(--font-sans);
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  position: relative;
+  padding-bottom: 8px;
+}
+
+.cu-footer-col h4::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 32px;
+  height: 2px;
+  background: var(--cu-gold);
+}
+
+.cu-footer-about p {
+  margin-bottom: 14px;
+  line-height: 1.6;
+  font-size: 0.86rem;
+  color: #cfd8dc;
+}
+
+.cu-footer-links {
+  list-style: none;
+}
+
+.cu-footer-links li {
+  margin-bottom: 9px;
+}
+
+.cu-footer-links a {
+  color: #b0bec5;
+  text-decoration: none;
+  font-size: 0.86rem;
+  transition: all 0.2s ease;
+  display: inline-block;
+}
+
+.cu-footer-links a:hover {
+  color: var(--cu-gold);
+  transform: translateX(4px);
+}
+
+.cu-footer-contact p {
+  margin-bottom: 10px;
+  font-size: 0.86rem;
+  line-height: 1.6;
+}
+
+.cu-footer-socials {
+  display: flex;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.cu-social-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  border-radius: 50%;
+  font-size: 0.85rem;
+  transition: all 0.2s ease;
+}
+
+.cu-social-icon:hover {
+  background: var(--cu-gold);
+  color: var(--cu-navy);
+  transform: translateY(-2px);
+}
+
+.cu-footer-bottom {
+  background: #000f22;
+  padding: 18px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 0.8rem;
+  color: #78909c;
+}
+
+.cu-footer-bottom-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.cu-footer-bottom-links {
+  display: flex;
+  gap: 16px;
+  list-style: none;
+}
+
+.cu-footer-bottom-links a {
+  color: #78909c;
+}
+
+.cu-footer-bottom-links a:hover {
+  color: var(--cu-gold);
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .cu-footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .cu-header-right {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .cu-hero-image {
+    height: 240px;
+  }
+  .cu-footer-grid {
+    grid-template-columns: 1fr;
+  }
+  .cu-mobile-toggle {
+    display: block;
+  }
+  .cu-nav-menu {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background: var(--cu-navy-dark);
+  }
+  .cu-nav-menu.show {
+    display: flex;
+  }
+}
+

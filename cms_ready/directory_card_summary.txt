@@ -1,0 +1,14 @@
+# CHRIST UNIVERSITY DIRECTORY CARD SUMMARY (FOR /centres & /cells DIRECTORY)
+
+Thumbnail Image to Upload:
+- Path: SDG_Cell_Website_Assets/01_Banners/center_card_thumbnail.svg (or .jpg, 400 x 260 px)
+
+Card Title:
+Sustainable Development Cell (SDG)
+
+Short Summary (50 words):
+The Sustainable Development Goals (SDG) Cell at CHRIST (Deemed to be University) is a vibrant, student-driven and faculty-mentored platform dedicated to fostering awareness, action, and innovation aligned with the United Nations' 17 Sustainable Development Goals. By integrating sustainability into academics, research, and campus life, the Cell empowers students to become ethical leaders and change-makers driving meaningful impact for a just and sustainable future.
+
+URL Route:
+https://lavasa.christuniversity.in/center/C/Sustainable-Development-Cell
+

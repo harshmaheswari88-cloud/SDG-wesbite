@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <rect width="300" height="300" fill="#FD6925" rx="8"/>
+  <text x="24" y="52" font-family="'Open Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="38" fill="#ffffff">9</text>
+  <text x="24" y="80" font-family="'Open Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="15" fill="#ffffff" letter-spacing="0.5">
+    <tspan x="24" y="78">INDUSTRY,</tspan>
+    <tspan x="24" y="94">INNOVATION &amp;</tspan>
+    <tspan x="24" y="110">INFRASTRUCTURE</tspan>
+  </text>
+  
+        <g fill="#ffffff" stroke="#ffffff">
+            <circle cx="120" cy="140" r="22" fill="none" stroke-width="10"/>
+            <circle cx="120" cy="140" r="9"/>
+            <circle cx="178" cy="175" r="18" fill="none" stroke-width="8"/>
+            <circle cx="178" cy="175" r="7"/>
+            <path d="M120 108 v8 M120 164 v8 M88 140 h8 M144 140 h8" stroke-width="8" stroke-linecap="round"/>
+            <path d="M178 150 v5 M178 195 v5 M153 175 h5 M198 175 h5" stroke-width="6" stroke-linecap="round"/>
+        </g>
+</svg>

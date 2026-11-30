@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <rect width="300" height="300" fill="#0A97D9" rx="8"/>
+  <text x="24" y="52" font-family="'Open Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="38" fill="#ffffff">14</text>
+  <text x="24" y="80" font-family="'Open Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="15" fill="#ffffff" letter-spacing="0.5">
+    <tspan x="24" y="78">LIFE BELOW WATER</tspan>
+  </text>
+  
+        <g fill="#ffffff">
+            <path d="M120 140 c25 -25 70 -10 80 15 c-10 25 -55 40 -80 15 c-15 10 -25 5 -30 -5 c10 -5 15 -15 30 -25 z"/>
+            <circle cx="180" cy="145" r="3" fill="#0A97D9"/>
+            <path d="M70 190 q20 -15 40 0 t40 0 t40 0 t40 0" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+            <path d="M70 210 q20 -15 40 0 t40 0 t40 0 t40 0" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+        </g>
+</svg>

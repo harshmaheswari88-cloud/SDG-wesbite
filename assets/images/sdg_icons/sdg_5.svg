@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <rect width="300" height="300" fill="#FF3A21" rx="8"/>
+  <text x="24" y="52" font-family="'Open Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="38" fill="#ffffff">5</text>
+  <text x="24" y="80" font-family="'Open Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="15" fill="#ffffff" letter-spacing="0.5">
+    <tspan x="24" y="78">GENDER EQUALITY</tspan>
+  </text>
+  
+        <g stroke="#ffffff" stroke-width="6" fill="none" stroke-linecap="round">
+            <circle cx="125" cy="160" r="32"/>
+            <path d="M125 192 v28"/>
+            <path d="M110 206 h30"/>
+            <circle cx="170" cy="130" r="30"/>
+            <path d="M192 108 l25 -25"/>
+            <path d="M195 83 h22 v22"/>
+        </g>
+</svg>

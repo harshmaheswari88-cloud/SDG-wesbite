@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <rect width="300" height="300" fill="#C5192D" rx="8"/>
+  <text x="24" y="52" font-family="'Open Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="38" fill="#ffffff">4</text>
+  <text x="24" y="80" font-family="'Open Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="15" fill="#ffffff" letter-spacing="0.5">
+    <tspan x="24" y="78">QUALITY EDUCATION</tspan>
+  </text>
+  
+        <g fill="#ffffff">
+            <polygon points="150,90 230,125 150,160 70,125"/>
+            <path d="M100 142 v30 c0 15 50 28 50 28 s50 -13 50 -28 v-30"/>
+            <path d="M225 130 v50 c-5 5 -15 5 -15 0 v-45" fill="none" stroke="#ffffff" stroke-width="3"/>
+            <circle cx="218" cy="182" r="5"/>
+        </g>
+</svg>

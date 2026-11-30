@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <rect width="300" height="300" fill="#4C9F38" rx="8"/>
+  <text x="24" y="52" font-family="'Open Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="38" fill="#ffffff">3</text>
+  <text x="24" y="80" font-family="'Open Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="15" fill="#ffffff" letter-spacing="0.5">
+    <tspan x="24" y="78">GOOD HEALTH &amp;</tspan>
+    <tspan x="24" y="94">WELL-BEING</tspan>
+  </text>
+  
+        <g fill="#ffffff">
+            <path d="M150 215 l-10 -10 c-45 -42 -75 -69 -75 -103 c0 -28 22 -50 50 -50 c16 0 31 8 35 20 c4 -12 19 -20 35 -20 c28 0 50 22 50 50 c0 34 -30 61 -75 103 z" fill-opacity="0.25"/>
+            <path d="M75 145 l35 0 l12 -28 l18 55 l16 -40 l10 13 l49 0" stroke="#ffffff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+</svg>

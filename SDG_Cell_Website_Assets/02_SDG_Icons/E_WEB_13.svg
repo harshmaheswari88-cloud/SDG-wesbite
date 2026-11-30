@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <rect width="300" height="300" fill="#3F7E44" rx="8"/>
+  <text x="24" y="52" font-family="'Open Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="38" fill="#ffffff">13</text>
+  <text x="24" y="80" font-family="'Open Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="15" fill="#ffffff" letter-spacing="0.5">
+    <tspan x="24" y="78">CLIMATE ACTION</tspan>
+  </text>
+  
+        <g fill="#ffffff">
+            <circle cx="150" cy="155" r="50" fill="none" stroke="#ffffff" stroke-width="6"/>
+            <path d="M102 155 h96 M150 105 v100" stroke="#ffffff" stroke-width="4"/>
+            <ellipse cx="150" cy="155" rx="25" ry="50" fill="none" stroke="#ffffff" stroke-width="4"/>
+            <path d="M80 120 C110 90 190 90 220 120" stroke="#ffffff" stroke-width="6" fill="none" stroke-linecap="round"/>
+        </g>
+</svg>

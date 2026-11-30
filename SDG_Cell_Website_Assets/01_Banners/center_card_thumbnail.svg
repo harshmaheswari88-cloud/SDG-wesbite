@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+  <defs>
+    <linearGradient id="thumbGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#002147"/>
+      <stop offset="60%" stop-color="#0f4532"/>
+      <stop offset="100%" stop-color="#2e7d32"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="260" fill="url(#thumbGrad)"/>
+  
+  <!-- Decorative curves -->
+  <path d="M 0 190 Q 150 140 280 180 T 400 160 L 400 260 L 0 260 Z" fill="#0b2c1f" opacity="0.6"/>
+  <path d="M 0 210 Q 180 170 330 210 T 400 190 L 400 260 L 0 260 Z" fill="#1b5e20" opacity="0.8"/>
+  
+  <!-- UN SDG Wheel Mini -->
+  <circle cx="330" cy="70" r="50" fill="none" stroke="#CFA846" stroke-width="4" stroke-dasharray="8 4"/>
+  <circle cx="330" cy="70" r="38" fill="#002147"/>
+  <text x="330" y="67" font-family="'Open Sans', sans-serif" font-size="11" font-weight="800" fill="#CFA846" text-anchor="middle">SDG</text>
+  <text x="330" y="80" font-family="'Open Sans', sans-serif" font-size="9" font-weight="700" fill="#FFFFFF" text-anchor="middle">CELL</text>
+
+  <!-- Content -->
+  <rect x="24" y="24" width="160" height="24" rx="4" fill="rgba(207, 168, 70, 0.25)" stroke="#CFA846"/>
+  <text x="32" y="40" font-family="'Open Sans', sans-serif" font-size="10" font-weight="800" fill="#FCE082" letter-spacing="0.5">PUNE LAVASA CAMPUS</text>
+
+  <text x="24" y="85" font-family="'Open Sans', sans-serif" font-size="20" font-weight="800" fill="#FFFFFF">SUSTAINABLE</text>
+  <text x="24" y="110" font-family="'Open Sans', sans-serif" font-size="20" font-weight="800" fill="#FFFFFF">DEVELOPMENT</text>
+  <text x="24" y="135" font-family="'Open Sans', sans-serif" font-size="20" font-weight="800" fill="#CFA846">GOALS CELL</text>
+
+  <line x1="24" y1="150" x2="240" y2="150" stroke="#CFA846" stroke-width="2"/>
+  
+  <text x="24" y="172" font-family="'Open Sans', sans-serif" font-size="11" font-weight="600" fill="#E0F2F1">UNAI SDG Hub 5 Chair</text>
+  <text x="24" y="190" font-family="'Open Sans', sans-serif" font-size="10" fill="#B2DFDB">Empowering Ethical Leadership &amp; Green Action</text>
+
+  <rect x="24" y="215" width="130" height="26" rx="4" fill="#CFA846"/>
+  <text x="89" y="232" font-family="'Open Sans', sans-serif" font-size="10" font-weight="700" fill="#002147" text-anchor="middle">EXPLORE CELL →</text>
+</svg>
