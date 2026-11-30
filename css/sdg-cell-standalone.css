@@ -320,7 +320,6 @@ img {
 
 /* Content Visibility Performance Boost */
 #overview .sdg-goals-grid,
-#activities .sdg-docs-grid,
 #gallery .sdg-gallery-grid {
   content-visibility: auto;
   contain-intrinsic-size: 500px;
@@ -1202,57 +1201,7 @@ img {
   border-radius: 4px;
 }
 
-/* ==========================================================================
-   6. Publications & Audits
-   ========================================================================== */
-.sdg-docs-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: 14px;
-  margin-bottom: 30px;
-}
 
-.sdg-doc-card {
-  background: var(--cu-white);
-  border: 1px solid var(--cu-border);
-  border-radius: var(--cu-radius);
-  padding: 14px 18px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  box-shadow: var(--cu-shadow-sm);
-  transition: all 0.2s ease;
-}
-
-.sdg-doc-card:hover {
-  border-color: var(--cu-gold);
-  transform: translateY(-2px);
-  box-shadow: var(--cu-shadow);
-}
-
-.sdg-doc-left {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.sdg-doc-icon {
-  font-size: 1.7rem;
-  color: #c62828;
-}
-
-.sdg-doc-title {
-  font-size: 0.88rem;
-  font-weight: 700;
-  color: var(--cu-navy);
-  margin-bottom: 2px;
-}
-
-.sdg-doc-meta {
-  font-size: 0.74rem;
-  color: var(--cu-text-muted);
-}
 
 .sdg-btn-sm {
   display: inline-flex;
@@ -2100,26 +2049,7 @@ img {
     grid-template-columns: 1fr;
   }
 
-  /* Documents list */
-  .sdg-docs-grid {
-    grid-template-columns: 1fr;
-  }
-  .sdg-doc-card {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 10px;
-  }
-  .sdg-doc-card > div:last-child {
-    width: 100%;
-    display: flex;
-    gap: 8px;
-  }
-  .sdg-doc-card > div:last-child .sdg-btn-sm {
-    flex: 1;
-    text-align: center;
-    justify-content: center;
-    min-height: 38px;
-  }
+
 
   /* Record item */
   .sdg-record-item {
