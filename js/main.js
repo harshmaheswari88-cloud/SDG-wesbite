@@ -178,14 +178,6 @@ function initTabNavigation() {
   });
 
   // Mobile Drawer Open / Close
-  const headMenuBtn = document.getElementById('inf-head-menubtn');
-  if (headMenuBtn) {
-    headMenuBtn.addEventListener('click', () => {
-      page.classList.add('inf-navopen');
-      if (drawerClose) drawerClose.focus();
-    });
-  }
-
   if (navFab) {
     navFab.addEventListener('click', () => {
       page.classList.add('inf-navopen');

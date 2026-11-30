@@ -376,41 +376,6 @@ img {
   }
 }
 
-/* Top Backlink */
-.inf-backlink {
-  display: inline-flex;
-  align-items: center;
-  gap: .4rem;
-  margin: 0 0 .85rem 0;
-  padding: .32rem .65rem;
-  font-family: var(--inf-label);
-  font-size: .75rem;
-  font-weight: 700;
-  letter-spacing: .06em;
-  text-transform: uppercase;
-  color: var(--inf-meta);
-  text-decoration: none !important;
-  background: rgba(12, 77, 139, 0.05);
-  border-radius: 4px;
-  border: 1px solid rgba(211, 226, 242, 0.8);
-  transition: all 150ms ease;
-  width: fit-content;
-}
-
-.inf-backlink:hover {
-  color: var(--inf-navy);
-  background: rgba(12, 77, 139, 0.12);
-  border-color: var(--inf-navy);
-  transform: translateX(-2px);
-}
-
-.inf-backlink .inf-i {
-  width: .75rem;
-  height: .75rem;
-  stroke-width: 2.4;
-  transform: rotate(180deg);
-}
-
 /* Brand Identity Lockup */
 .inf-ident {
   display: block;
@@ -1818,21 +1783,6 @@ img {
   color: #ffffff;
 }
 
-/* Mobile top bar layout */
-.inf-ident-topline {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  width: 100%;
-  margin-bottom: 0.85rem;
-}
-.inf-ident-topline .inf-backlink {
-  margin: 0;
-}
-.inf-head-menubtn {
-  display: none;
-}
-
 /* ==========================================================================
    11. Comprehensive Responsive Breakpoints (Tablets & Phones)
    ========================================================================== */
@@ -1844,32 +1794,32 @@ img {
     --inf-padr: 18px;
   }
 
-  .inf-head-menubtn {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.4rem;
-    padding: 0.42rem 0.95rem;
-    background: var(--inf-deep);
-    color: #ffffff;
-    border: 1.5px solid var(--inf-gold);
-    border-radius: 980px;
-    font-family: var(--inf-sans);
-    font-size: 0.82rem;
-    font-weight: 700;
-    cursor: pointer;
-    box-shadow: 0 4px 12px rgba(8, 58, 106, 0.25);
-    transition: all 0.2s ease;
+  .inf-rail {
+    position: static;
+    height: auto;
+    padding: 1.1rem 1.25rem;
+    background: var(--inf-mist);
+    border-right: 0;
+    border-bottom: 1px solid var(--inf-rule);
   }
-  .inf-head-menubtn:hover,
-  .inf-head-menubtn:active {
-    background: var(--inf-navy);
-    transform: translateY(-1px);
+
+  .inf-ident {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
   }
-  .inf-head-menubtn .inf-i {
-    width: 0.95rem;
-    height: 0.95rem;
-    color: #F2C77A;
-    stroke-width: 2.2;
+
+  .inf-ident::after {
+    margin-top: 0.65rem;
+  }
+
+  .inf-brand-title {
+    font-size: 1.45rem;
+    margin-bottom: 0.2rem;
+  }
+
+  .inf-ident .inf-sub {
+    font-size: 0.84rem;
   }
 
   .inf-page.inf-navopen {
