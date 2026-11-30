@@ -97,8 +97,8 @@ function scrollToId(targetId, smooth = true) {
     window.scrollTo(0, finalTop);
   }
 
-  if (history && history.pushState) {
-    history.pushState(null, null, `#${cleanId}`);
+  if (history && history.replaceState) {
+    history.replaceState(null, null, `#${cleanId}`);
   }
 
   return true;
@@ -122,16 +122,6 @@ function markActiveLink(linkElem) {
   if (linkElem) {
     linkElem.setAttribute('aria-current', 'true');
     linkElem.classList.add('active');
-
-    // Keep active link visible in sticky rail
-    const rail = document.querySelector('.inf-rail');
-    if (rail && window.innerWidth >= 1024) {
-      try {
-        linkElem.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-      } catch (e) {
-        linkElem.scrollIntoView();
-      }
-    }
   }
 }
 
@@ -237,11 +227,14 @@ function initTabNavigation() {
   window.addEventListener('resize', queueSpy, { passive: true });
 
   // Handle URL hash on initial load
-  if (window.location.hash) {
+  if (window.location.hash && window.location.hash !== '#' && window.location.hash !== '#overview') {
     const hashId = window.location.hash.substring(1);
-    window.setTimeout(() => {
-      scrollToId(hashId, false);
-    }, 100);
+    const targetEl = document.getElementById(hashId);
+    if (targetEl) {
+      window.setTimeout(() => {
+        scrollToId(hashId, false);
+      }, 50);
+    }
   } else {
     spyActive();
   }

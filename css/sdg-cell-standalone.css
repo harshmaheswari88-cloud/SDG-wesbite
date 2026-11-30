@@ -318,12 +318,6 @@ img {
   height: 1.1rem;
 }
 
-/* Content Visibility Performance Boost */
-#overview .sdg-goals-grid,
-#gallery .sdg-gallery-grid {
-  content-visibility: auto;
-  contain-intrinsic-size: 500px;
-}
 
 .inf-i {
   width: 1.25em;
