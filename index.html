@@ -3,7 +3,7 @@
 
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
   <title>Sustainable Development Goals (SDG) Cell | CHRIST (Deemed to be University), Pune Lavasa Campus</title>
   <meta name="description"
     content="Official portal of the Sustainable Development Goals (SDG) Cell at CHRIST (Deemed to be University), Pune Lavasa Campus — United Nations Academic Impact (UNAI) SDG Hub 5 Global Chair (2025–2027).">
@@ -169,12 +169,20 @@
         <!-- Rail Top: University Backlink & Identity -->
         <div class="inf-railtop">
           <div class="inf-ident">
-            <a class="inf-backlink" href="https://lavasa.christuniversity.in/centres" target="_blank" rel="noopener">
-              <svg aria-hidden="true" class="inf-i">
-                <use href="#inf-i-chev"></use>
-              </svg>
-              <span>All Centres</span>
-            </a>
+            <div class="inf-ident-topline">
+              <a class="inf-backlink" href="https://lavasa.christuniversity.in/centres" target="_blank" rel="noopener">
+                <svg aria-hidden="true" class="inf-i">
+                  <use href="#inf-i-chev"></use>
+                </svg>
+                <span>All Centres</span>
+              </a>
+              <button class="inf-head-menubtn" id="inf-head-menubtn" type="button" aria-label="Open navigation menu">
+                <svg aria-hidden="true" class="inf-i">
+                  <use href="#inf-i-menu"></use>
+                </svg>
+                <span>Menu</span>
+              </button>
+            </div>
 
             <div class="inf-brand">
               <div class="inf-brand-logos">
@@ -1132,59 +1140,38 @@
             <span class="sdg-pane-tag">Campus Action &bull; Community Engagement &bull; Research</span>
           </div>
 
-          <div
-            style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-bottom: 36px;">
-            <div
-              style="background: #fff; border: 1px solid #e2e8f0; border-top: 4px solid var(--cu-green); padding: 24px; border-radius: 8px;">
-              <div style="font-size: 2.2rem; margin-bottom: 12px;">☀️</div>
-              <h4 style="color: var(--cu-navy); font-size: 1.15rem; margin-bottom: 8px; font-weight: 800;">Campus
-                Sustainability &amp; Energy</h4>
-              <p style="font-size: 0.9rem; color: #555; line-height: 1.6;">Lavasa campus leverages 100% LED lighting,
-                motion sensor fixtures, and rooftop solar arrays delivering 125 MWh clean electricity annually.
-                Rainwater harvesting tanks recharge groundwater across the Mulshi catchment.</p>
+          <div class="sdg-initiatives-grid">
+            <div class="sdg-initiative-card">
+              <div class="sdg-initiative-icon">☀️</div>
+              <h4>Campus Sustainability &amp; Energy</h4>
+              <p>Lavasa campus leverages 100% LED lighting, motion sensor fixtures, and rooftop solar arrays delivering 125 MWh clean electricity annually. Rainwater harvesting tanks recharge groundwater across the Mulshi catchment.</p>
             </div>
 
-            <div
-              style="background: #fff; border: 1px solid #e2e8f0; border-top: 4px solid var(--cu-green); padding: 24px; border-radius: 8px;">
-              <div style="font-size: 2.2rem; margin-bottom: 12px;">🤝</div>
-              <h4 style="color: var(--cu-navy); font-size: 1.15rem; margin-bottom: 8px; font-weight: 800;">Community
-                Outreach &amp; Rural Action</h4>
-              <p style="font-size: 0.9rem; color: #555; line-height: 1.6;">Partnering with Centre for Social Action
-                (CSA), our volunteers mentor children in Dasve and Mulshi village schools, run plastic-free awareness
-                drives, and empower local women artisans in sustainable handicrafts.</p>
+            <div class="sdg-initiative-card">
+              <div class="sdg-initiative-icon">🤝</div>
+              <h4>Community Outreach &amp; Rural Action</h4>
+              <p>Partnering with Centre for Social Action (CSA), our volunteers mentor children in Dasve and Mulshi village schools, run plastic-free awareness drives, and empower local women artisans in sustainable handicrafts.</p>
             </div>
 
-            <div
-              style="background: #fff; border: 1px solid #e2e8f0; border-top: 4px solid var(--cu-green); padding: 24px; border-radius: 8px;">
-              <div style="font-size: 2.2rem; margin-bottom: 12px;">📊</div>
-              <h4 style="color: var(--cu-navy); font-size: 1.15rem; margin-bottom: 8px; font-weight: 800;">Research
-                &amp; Sustainability Literacy</h4>
-              <p style="font-size: 0.9rem; color: #555; line-height: 1.6;">Over 42 undergraduate and postgraduate
-                courses map directly to UN SDGs. Our faculty actively publish Scopus-indexed research in environmental
-                analytics, ESG investing, and climate policy.</p>
+            <div class="sdg-initiative-card">
+              <div class="sdg-initiative-icon">📊</div>
+              <h4>Research &amp; Sustainability Literacy</h4>
+              <p>Over 42 undergraduate and postgraduate courses map directly to UN SDGs. Our faculty actively publish Scopus-indexed research in environmental analytics, ESG investing, and climate policy.</p>
             </div>
 
-            <div
-              style="background: #fff; border: 1px solid #e2e8f0; border-top: 4px solid var(--cu-green); padding: 24px; border-radius: 8px;">
-              <div style="font-size: 2.2rem; margin-bottom: 12px;">♻️</div>
-              <h4 style="color: var(--cu-navy); font-size: 1.15rem; margin-bottom: 8px; font-weight: 800;">Zero-Waste
-                &amp; Circular Campus</h4>
-              <p style="font-size: 0.9rem; color: #555; line-height: 1.6;">Strict enforcement of single-use plastic ban,
-                segregated 3-bin waste system, on-site mechanical composters turning dining waste into organic
-                landscaping fertilizer, and certified e-waste recycling.</p>
+            <div class="sdg-initiative-card">
+              <div class="sdg-initiative-icon">♻️</div>
+              <h4>Zero-Waste &amp; Circular Campus</h4>
+              <p>Strict enforcement of single-use plastic ban, segregated 3-bin waste system, on-site mechanical composters turning dining waste into organic landscaping fertilizer, and certified e-waste recycling.</p>
             </div>
           </div>
 
-          <div
-            style="background: linear-gradient(135deg, #002147 0%, #004d40 100%); color: #fff; border-radius: 8px; padding: 30px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; border-left: 6px solid var(--cu-gold);">
+          <div class="sdg-survey-banner">
             <div>
-              <h3 style="color: var(--cu-gold); font-size: 1.35rem; margin-bottom: 6px;">Participate in the Annual
-                Sustainability Literacy Survey</h3>
-              <p style="color: #e0f2f1; font-size: 0.92rem; margin: 0; max-width: 650px;">Your feedback directly steers
-                university eco-policies, green curriculum electives, and campus infrastructure priorities.</p>
+              <h3>Participate in the Annual Sustainability Literacy Survey</h3>
+              <p>Your feedback directly steers university eco-policies, green curriculum electives, and campus infrastructure priorities.</p>
             </div>
-            <button class="sdg-btn-minimal sdg-btn-minimal-primary js-open-survey"
-              style="padding: 11px 22px; font-size: 0.92rem; width: auto;">
+            <button class="sdg-btn-minimal sdg-btn-minimal-primary js-open-survey" style="width: auto;">
               Take Survey Now &rarr;
             </button>
           </div>
@@ -1346,47 +1333,35 @@
             <small style="font-size: 0.82rem; font-weight: 600; color: #5f6368;">Official EMT Records</small>
           </div>
 
-          <div style="display: flex; flex-direction: column; gap: 14px; margin-bottom: 30px;">
-            <div
-              style="background: #ffffff; border: 1px solid #e0e6ed; padding: 18px 22px; border-radius: 6px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+          <div class="sdg-records-list">
+            <div class="sdg-record-item">
               <div>
-                <strong style="color: var(--cu-navy); font-size: 1rem;">1. StatConnect 2026: Bridging Campuses, Ideas
-                  and Experiences</strong>
-                <div style="font-size: 0.82rem; color: #666;">08 Sep 2026 &ndash; 12 Sep 2026 &bull; CHRIST University,
-                  Pune Lavasa Campus &amp; Pune Industry Sites &bull; Dept. of CS, Dept. of Statistics &amp; Data
-                  Science, SDG Cell</div>
+                <strong>1. StatConnect 2026: Bridging Campuses, Ideas and Experiences</strong>
+                <div class="sdg-record-meta">08 Sep 2026 &ndash; 12 Sep 2026 &bull; CHRIST University, Pune Lavasa Campus &amp; Pune Industry Sites &bull; Dept. of CS, Dept. of Statistics &amp; Data Science, SDG Cell</div>
               </div>
               <span class="sdg-tag">Report Approved</span>
             </div>
 
-            <div
-              style="background: #ffffff; border: 1px solid #e0e6ed; padding: 18px 22px; border-radius: 6px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+            <div class="sdg-record-item">
               <div>
-                <strong style="color: var(--cu-navy); font-size: 1rem;">2. Vichar: Ideas that create impact &ndash; SDG
-                  Cell Orientation (BBA Department)</strong>
-                <div style="font-size: 0.82rem; color: #666;">12 Sep 2026 &bull; Auditorium, Management Block &bull; SBM
-                  &ndash; BBA &amp; SDG Cell</div>
+                <strong>2. Vichar: Ideas that create impact &ndash; SDG Cell Orientation (BBA Department)</strong>
+                <div class="sdg-record-meta">12 Sep 2026 &bull; Auditorium, Management Block &bull; SBM &ndash; BBA &amp; SDG Cell</div>
               </div>
               <span class="sdg-tag">Proposal Approved</span>
             </div>
 
-            <div
-              style="background: #ffffff; border: 1px solid #e0e6ed; padding: 18px 22px; border-radius: 6px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+            <div class="sdg-record-item">
               <div>
-                <strong style="color: var(--cu-navy); font-size: 1rem;">3. Gender Equality &amp; Mental Well-Being
-                  Awareness Session</strong>
-                <div style="font-size: 0.82rem; color: #666;">18 Sep 2026 &bull; Resource Person: Dr. Samiksha Murkute
-                  &bull; SDG Cell</div>
+                <strong>3. Gender Equality &amp; Mental Well-Being Awareness Session</strong>
+                <div class="sdg-record-meta">18 Sep 2026 &bull; Resource Person: Dr. Samiksha Murkute &bull; SDG Cell</div>
               </div>
               <span class="sdg-tag">Proposal Reviewed</span>
             </div>
 
-            <div
-              style="background: #ffffff; border: 1px solid #e0e6ed; padding: 18px 22px; border-radius: 6px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+            <div class="sdg-record-item">
               <div>
-                <strong style="color: var(--cu-navy); font-size: 1rem;">4. Huntopia 2.0</strong>
-                <div style="font-size: 0.82rem; color: #666;">01 Oct 2026 &bull; Activity Hub, Central Block &bull;
-                  Faculty In-Charge: Anita Kumari</div>
+                <strong>4. Huntopia 2.0</strong>
+                <div class="sdg-record-meta">01 Oct 2026 &bull; Activity Hub, Central Block &bull; Faculty In-Charge: Anita Kumari</div>
               </div>
               <span class="sdg-tag">Proposal Approved</span>
             </div>

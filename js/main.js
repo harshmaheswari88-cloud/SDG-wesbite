@@ -178,6 +178,14 @@ function initTabNavigation() {
   });
 
   // Mobile Drawer Open / Close
+  const headMenuBtn = document.getElementById('inf-head-menubtn');
+  if (headMenuBtn) {
+    headMenuBtn.addEventListener('click', () => {
+      page.classList.add('inf-navopen');
+      if (drawerClose) drawerClose.focus();
+    });
+  }
+
   if (navFab) {
     navFab.addEventListener('click', () => {
       page.classList.add('inf-navopen');
@@ -964,7 +972,7 @@ function initTeamFilter() {
 // Global modal close helper
 document.querySelectorAll('.sdg-modal-close, .sdg-modal-overlay').forEach(el => {
   el.addEventListener('click', (e) => {
-    if (e.target === el) {
+    if (e.target === el || el.classList.contains('sdg-modal-close')) {
       document.querySelectorAll('.sdg-modal-overlay').forEach(m => m.classList.remove('active'));
     }
   });
