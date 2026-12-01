@@ -11,7 +11,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initSustainabilitySurvey();
   initEventRegistration();
   initPhotoLightbox();
-  initContactForm();
   initTeamFilter();
 });
 
@@ -903,32 +902,7 @@ function initPhotoLightbox() {
 }
 
 // ==========================================================================
-// 7. Contact Form Validation
-// ==========================================================================
-function initContactForm() {
-  const form = document.getElementById('sdgContactForm');
-  if (!form) return;
-
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const btn = form.querySelector('button[type="submit"]');
-
-    btn.innerText = "Transmitting Message...";
-    btn.disabled = true;
-
-    setTimeout(() => {
-      form.innerHTML = `
-        <div style="background: #e8f5e9; border: 1px solid #a5d6a7; color: #1b5e20; padding: 20px; border-radius: 6px; text-align: center;">
-          <h4 style="margin: 0 0 6px 0; font-size: 1.15rem;">✓ Message Sent Successfully!</h4>
-          <p style="margin: 0; font-size: 0.88rem;">Thank you for contacting the SDG Cell, CHRIST Pune Lavasa Campus. Your inquiry has been routed to the student &amp; faculty secretariat. We will respond via official email within 2 working days.</p>
-        </div>
-      `;
-    }, 1000);
-  });
-}
-
-// ==========================================================================
-// 9. Team Role Filter
+// 7. Team Role Filter
 // ==========================================================================
 function initTeamFilter() {
   const filterBtns = document.querySelectorAll('.sdg-team-filter-btn');

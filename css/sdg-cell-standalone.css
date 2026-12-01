@@ -1287,52 +1287,8 @@ img {
 }
 
 /* ==========================================================================
-   8. Contact Form
+   8. Form Controls (Modals & Registration)
    ========================================================================== */
-.sdg-contact-grid {
-  display: grid;
-  grid-template-columns: 1fr 1.25fr;
-  gap: 28px;
-  margin-bottom: 32px;
-}
-
-.sdg-contact-card {
-  background: var(--cu-white);
-  border: 1px solid var(--cu-border);
-  border-top: 4px solid var(--cu-navy);
-  border-radius: var(--cu-radius);
-  padding: 22px;
-  box-shadow: var(--cu-shadow-sm);
-}
-
-.sdg-contact-row {
-  display: flex;
-  align-items: flex-start;
-  gap: 12px;
-  margin-bottom: 16px;
-}
-
-.sdg-contact-icon {
-  font-size: 1.2rem;
-  color: var(--cu-gold);
-  flex-shrink: 0;
-  margin-top: 2px;
-}
-
-.sdg-contact-row h5 {
-  color: var(--cu-navy);
-  font-size: 0.9rem;
-  font-weight: 700;
-  margin-bottom: 2px;
-}
-
-.sdg-contact-row p {
-  font-size: 0.84rem;
-  color: var(--cu-text-main);
-  margin: 0;
-  line-height: 1.5;
-}
-
 .sdg-form-group {
   margin-bottom: 12px;
 }
@@ -1823,10 +1779,6 @@ img {
     border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     padding: 8px;
   }
-  .sdg-contact-grid {
-    grid-template-columns: 1fr;
-    gap: 22px;
-  }
   .sdg-footer-grid {
     grid-template-columns: 1fr;
     gap: 24px;
@@ -2057,11 +2009,6 @@ img {
   .sdg-form-control {
     font-size: 16px !important;
     padding: 10px 12px;
-  }
-  .sdg-contact-card button[type="submit"] {
-    width: 100% !important;
-    justify-content: center;
-    min-height: 44px;
   }
 }
 
